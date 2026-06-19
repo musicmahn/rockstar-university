@@ -33,8 +33,6 @@ COPY . .
 # Build the server bundle
 RUN pnpm build
 
-# Build the Expo web static bundle
-RUN npx expo export --platform web --output-dir dist/web
 
 EXPOSE 3000
 
